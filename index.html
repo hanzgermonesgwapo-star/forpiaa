@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>For Piaa 💜</title>
+
+    <!-- Romantic Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap"
+          rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================
+         OPENING SCREEN
+    ========================== -->
+
+    <div id="opening">
+
+        <div class="opening-small">
+            
+        </div>
+
+        <h1 class="opening-title">
+            Hii daii 💜
+        </h1>
+
+        <div class="opening-message">
+
+            di ko alam dai mag persmobb
+            <br>
+
+            asya ini nalang
+
+            <br><br>
+
+            lala ko talaga HAHAHA 
+
+            <br><br>
+
+            open it daiii. 
+
+        </div>
+
+        <button
+            class="open-button"
+            onclick="openLetter()">
+
+            💌 open
+
+        </button>
+
+    </div>
+
+
+
+    <!-- =========================
+         SERIOUS QUESTION
+    ========================== -->
+
+    <div id="seriousQuestion">
+
+        <div class="question-heart">
+            💜
+        </div>
+
+        <div class="small-title">
+            WAIT LANG DAII...
+        </div>
+
+        <h1>
+            Piaa...
+        </h1>
+
+        <p class="serious-text">
+            Before you continue...
+        </p>
+
+        <div class="serious-question">
+
+            Gusto mo ba talaga ak? 🥹
+
+        </div>
+
+        <p class="little-text">
+
+            Think carefully ha...
+            HAHAHA 
+
+        </p>
+
+        <div class="serious-buttons">
+
+            <button
+                id="seriousYes"
+                onclick="seriousYes()">
+
+                YES 
+
+            </button>
+
+            <button
+                id="noButton"
+                onclick="moveNoButton()">
+
+                NO 
+
+            </button>
+
+        </div>
+
+        <p id="noMessage"></p>
+
+    </div>
+
+
+
+    <!-- =========================
+         YES POPUP
+    ========================== -->
+
+    <div id="yesPopup">
+
+        <div class="popup-card">
+
+            <div class="popup-heart">
+                💜
+            </div>
+
+            <h2>
+                UYYYYY!!! 
+            </h2>
+
+            <p>
+
+                NAG YESSSS SIYAA!!! 🥹
+                <br><br>
+
+                lala mo talaga dai ahahahahs!!! 😭💜
+
+            </p>
+
+            <p class="popup-small">
+
+                Okay okay...
+                continue na bang pa mag bago😭💌
+
+            </p>
+
+            <button onclick="continueToConfession()">
+
+                Continue 💌
+
+            </button>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =========================
+         MAIN CONFESSION
+    ========================== -->
+
+    <div id="mainContent">
+
+        <div class="heart-icon">
+            💜
+        </div>
+
+        <div class="small-title">
+            DEAR DAII
+        </div>
+
+        <h1>
+            Piaa...
+        </h1>
+
+        <p>
+
+            Okay...
+
+            I honestly don't know how to say this
+            without making things awkward. 😭
+
+        </p>
+
+        <p>
+
+            But somewhere along the way,
+
+            <span class="highlight">
+
+                you became more than just my
+                kamulay haha i mean yk that.
+
+            </span>
+
+        </p>
+
+        <p>
+
+            You're someone who makes my days better,
+            someone I love talking to,
+            and honestly...
+
+            someone I started falling for
+            without even realizing it lala HAHA. 
+
+        </p>
+
+        <p>
+
+            And yes...
+
+            daii pinag planohan to grabe ang awud ko para ma himo ko ini. 😂
+             soo daii...
+        </p>
+
+        <div class="question">
+
+            Will you be mine?
+
+        </div>
+
+        <p>
+
+           eme eme AHAHA...
+
+            😭😂
+
+            <br><br>
+
+            <strong>
+
+                Will you be my girlfriend dai? 💜
+
+            </strong>
+
+        </p>
+
+
+        <!-- CONFESSION BUTTONS -->
+
+        <div class="buttons">
+
+            <button
+                id="yes"
+                onclick="sayYes()">
+
+                YES 
+
+            </button>
+
+            <button
+                id="maybe"
+                onclick="sayMaybe()">
+
+                NO 
+
+            </button>
+
+        </div>
+
+
+
+        <!-- =========================
+             FINAL MESSAGE
+        ========================== -->
+
+        <div id="message">
+
+            <div class="big-heart">
+                💜
+            </div>
+
+            <h2 class="yes-title">
+
+                UY WEE? YESS???!
+
+            </h2>
+
+            <p>
+
+                Daii...
+
+                di kala maaram dai kun gaano ak ka saya rn HAHA
+                pweden nak kumaturog hasta ka hasta balit eme gad la.
+
+            </p>
+
+            <p>
+
+                grabe talaga grabe na dis grabe na tayo dai HAHAH 
+
+                hindi ak makapaniwala dai nga this is happening na
+
+                bang nag iinop laak dai? ayaw ko na magising char HAHA
+
+            </p>
+
+            <p>
+
+                Thank you for giving me a chance.
+
+                💜
+
+            </p>
+
+            <div class="signature">
+
+                — Hanzzz
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =========================
+         JAVASCRIPT
+    ========================== -->
+
+    <script>
+
+
+        /* =========================
+           OPEN LETTER
+        ========================== */
+
+        function openLetter() {
+
+            const opening =
+                document.getElementById("opening");
+
+            opening.style.opacity = "0";
+
+            setTimeout(function () {
+
+                opening.style.display = "none";
+
+                document
+                    .getElementById("seriousQuestion")
+                    .style.display = "flex";
+
+            }, 1000);
+
+        }
+
+
+
+        /* =========================
+           SERIOUS YES
+        ========================== */
+
+        function seriousYes() {
+
+            const question =
+                document.getElementById("seriousQuestion");
+
+            question.style.opacity = "0";
+
+            setTimeout(function () {
+
+                question.style.display = "none";
+
+                /* Show YES popup */
+
+                document
+                    .getElementById("yesPopup")
+                    .style.display = "flex";
+
+            }, 500);
+
+        }
+
+
+
+        /* =========================
+           CONTINUE AFTER YES
+        ========================== */
+
+        function continueToConfession() {
+
+            const popup =
+                document.getElementById("yesPopup");
+
+            popup.style.opacity = "0";
+
+            setTimeout(function () {
+
+                popup.style.display = "none";
+
+                document
+                    .getElementById("mainContent")
+                    .style.display = "block";
+
+            }, 500);
+
+        }
+
+
+
+        /* =========================
+           DODGE NO BUTTON
+        ========================== */
+
+        function moveNoButton() {
+
+            const button =
+                document.getElementById("noButton");
+
+            const message =
+                document.getElementById("noMessage");
+
+            message.innerHTML =
+                "HAHAHA nice try dai 😭💜";
+
+
+            button.style.position = "fixed";
+
+
+            const maxX =
+                window.innerWidth -
+                button.offsetWidth -
+                20;
+
+            const maxY =
+                window.innerHeight -
+                button.offsetHeight -
+                20;
+
+
+            const randomX =
+                Math.max(
+                    10,
+                    Math.random() * maxX
+                );
+
+            const randomY =
+                Math.max(
+                    10,
+                    Math.random() * maxY
+                );
+
+
+            button.style.left =
+                randomX + "px";
+
+            button.style.top =
+                randomY + "px";
+
+        }
+
+
+
+        /* =========================
+           FINAL YES
+        ========================== */
+
+        function sayYes() {
+
+            document
+                .querySelector(".buttons")
+                .style.display = "none";
+
+            document
+                .getElementById("message")
+                .style.display = "block";
+
+
+            /* Heart explosion */
+
+            for (let i = 0; i < 35; i++) {
+
+                let heart =
+                    document.createElement("div");
+
+                heart.className = "heart";
+
+                heart.innerHTML =
+                    [
+                        "💜",
+                        "🤍",
+                        "💕",
+                        "💗",
+                        "✨"
+                    ][
+                        Math.floor(
+                            Math.random() * 5
+                        )
+                    ];
+
+
+                heart.style.left =
+                    Math.random() * 100 + "%";
+
+                heart.style.fontSize =
+                    (20 + Math.random() * 35) + "px";
+
+                heart.style.animationDuration =
+                    (3 + Math.random() * 4) + "s";
+
+
+                document.body.appendChild(heart);
+
+
+                setTimeout(function () {
+
+                    heart.remove();
+
+                }, 7000);
+
+            }
+
+        }
+
+
+
+        /* =========================
+           I NEED TIME
+        ========================== */
+
+        function sayMaybe() {
+
+            alert(
+
+                "It's okay, Piaa 🥹💜\n\n" +
+                "Take your time. No pressure.\n\n" +
+                "I just wanted you to know " +
+                "how I really feel.\n\n" +
+                "— Hanz 💜"
+
+            );
+
+        }
+
+
+
+        /* =========================
+           FLOATING HEARTS
+        ========================== */
+
+        setInterval(function () {
+
+            let heart =
+                document.createElement("div");
+
+            heart.className = "heart";
+
+            heart.innerHTML =
+                [
+                    "💜",
+                    "🤍",
+                    "💕",
+                    "✨"
+                ][
+                    Math.floor(
+                        Math.random() * 4
+                    )
+                ];
+
+
+            heart.style.left =
+                Math.random() * 100 + "%";
+
+            heart.style.animationDuration =
+                (5 + Math.random() * 5) + "s";
+
+
+            document.body.appendChild(heart);
+
+
+            setTimeout(function () {
+
+                heart.remove();
+
+            }, 10000);
+
+        }, 1000);
+
+
+    </script>
+
+
+</body>
+
+</html>
